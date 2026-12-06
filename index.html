@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#BE9448">
+  <title>Welcome back — Bite's Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=La+Belle+Aurore&family=Shadows+Into+Light+Two&family=Marck+Script&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="widget-shell">
+    <section class="scene" aria-label="Cassette music player">
+      <div class="flipper" id="flipper" aria-label="Two-sided cassette">
+        <article class="face face-a">
+          <div class="cassette vertical-player">
+            <span class="upper-corner-cap" aria-hidden="true"></span>
+            <header class="cassette-top" aria-hidden="true"></header>
+            <div class="player-face">
+              <div class="mechanism-window" aria-label="Two vertically arranged gold tape reels">
+                <div class="reel-window">
+                  <div class="reel" id="reelLeft" role="button" tabindex="0" aria-label="Play or pause using the upper reel" title="Click to play or pause"><span class="reel-rotor" aria-hidden="true"><div class="reel-core"></div><i></i></span></div>
+                  <div class="tape-window vertical-tape" aria-hidden="true"><span class="tape-line"></span><span class="tape-line"></span><span class="tape-line"></span></div>
+                  <div class="reel" id="reelRight" role="button" tabindex="0" aria-label="Play or pause using the lower reel" title="Click to play or pause"><span class="reel-rotor" aria-hidden="true"><div class="reel-core"></div><i></i></span></div>
+                </div>
+              </div>
+              <div class="speaker-grille" aria-label="Speaker grille"></div>
+            </div>
+            <div class="display-deck">
+              <div class="screen-bezel">
+                <div class="display-screen">
+                  <div class="screen-topline"><span class="screen-track-title" id="trackName">WUTHERING WAVES - FRIEND OLD AND NEW (ORIGINAL GAME SOUNDTRACK)</span><span class="screen-signal">● ● ●</span></div>
+                  <h1 id="tapeTitle" contenteditable="false" spellcheck="false" aria-label="Cassette title">WELCOME BACK</h1>
+                  <div class="screen-note" id="subtitle">“I'm always here.”</div>
+                  <div class="screen-signature">— Luuk Herssen</div>
+                  <div class="screen-progress" id="trackProgress" role="slider" tabindex="0" aria-label="Seek through track" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Track position unavailable" aria-disabled="true">
+                    <i id="trackProgressFill"></i>
+                  </div>
+                  <div class="screen-footer"><span>SIDE A · NO. 03</span><strong><span id="trackDuration">--:--</span> <small>MIN</small></strong></div>
+                </div>
+              </div>
+              <div class="screen-controls" aria-label="Playback controls">
+                <button class="screen-control" id="screenRestartButton" type="button" aria-label="Restart track" title="Restart">|◀</button>
+                <button class="screen-control screen-play" id="screenPlayButton" type="button" aria-label="Play" title="Play">▶</button>
+                <button class="screen-control" id="screenForwardButton" type="button" aria-label="Skip forward 10 seconds" title="Forward 10 seconds">▶|</button>
+                <button class="screen-control" id="screenLoopButton" type="button" aria-label="Repeat off" aria-pressed="false" title="Repeat off">↻</button>
+              </div>
+            </div>
+            <div class="cassette-bottom"></div>
+          </div>
+        </article>
+
+        <article class="face face-b" aria-hidden="true" inert>
+          <div class="back-panel">
+            <header class="back-header">
+              <span class="tiny-label">BITE'S BAKERY</span>
+            </header>
+            <div class="back-content locked-content">
+              <p class="label-kicker">SIDE B · FIXED EDITION</p>
+              <h2>Behind the tape</h2>
+              <div class="locked-detail">
+                <span class="locked-label">YOUTUBE TRACK</span>
+                <strong>WUTHERING WAVES - FRIEND OLD AND NEW</strong>
+                <small>(ORIGINAL GAME SOUNDTRACK)</small>
+              </div>
+              <div class="locked-detail">
+                <span class="locked-label">CASSETTE TITLE</span>
+                <strong>WELCOME BACK</strong>
+              </div>
+              <div class="locked-note">
+                <span class="locked-label">LUUK'S NOTE</span>
+                <blockquote>“I'm always here.”</blockquote>
+                <span class="locked-signature">— Luuk Herssen</span>
+              </div>
+              <p class="back-note">This side is a keepsake. The track, title, and note are fixed.</p>
+            </div>
+            <button class="back-flip" id="backFlipButton" type="button">↶ RETURN TO SIDE A</button>
+          </div>
+        </article>
+      </div>
+      <div class="front-utility">
+        <div class="controls">
+          <button class="control-button secondary" id="flipButton" type="button" aria-label="Flip cassette to Side B">↻ <span>FLIP</span></button>
+        </div>
+        <div class="status-line"><span class="status-dot" id="statusDot"></span><span id="statusText">READY WHEN YOU ARE</span></div>
+      </div>
+    </section>
+    <div class="player-frame" id="playerFrame" aria-hidden="true"></div>
+    <p class="credit">a tiny listening corner · <span>Bite's Bakery</span></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
